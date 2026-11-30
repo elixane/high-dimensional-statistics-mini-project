@@ -9,7 +9,7 @@ It forecasts the power of turbine T01 at Penmanshiel wind farm (UK, March 2023) 
 |---|---|
 | `preprocess_turbine.py` | Cleans one turbine's raw 10-minute file: keeps the relevant signals, removes duplicate rows, masks downtime, averages to hourly values, and writes `hourly_T<id>.csv`. |
 | `join.py` | Joins the hourly files of the eight turbines, adds lagged predictors (lags 0–5) and hour-of-day terms, builds the response (T01 power in the next hour as a fraction of rated power), and writes `design_matrix.csv`. |
-| `<analysis_file>.R` | Rolling-window fitting, forecasting and evaluation, plus the tables and figures used in the report. |
+| `analysis.R` | Rolling-window fitting, forecasting and evaluation, plus the tables and figures used in the report. |
 
 ## Data
 
